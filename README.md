@@ -1,0 +1,3 @@
+Repository to store LuaJIT version 2.1 beta 3.
+Original source: http://luajit.org/download/LuaJIT-2.1.0-beta3.tar.gz
+
